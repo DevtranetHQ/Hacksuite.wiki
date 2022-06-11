@@ -18,8 +18,8 @@ We also need to optimize database connections. If each function is allowed to cr
 Finally, logging and monitoring needs to be improved to have good insights into serverless deployments.
 
 ## Resources
-[Scalability vs Elasticity](https://blog.turbonomic.com/blog/on-technology/cloud-elasticity-vs-cloud-scalability)
-[Serverless Functions - Vercel](https://vercel.com/docs/concepts/functions)
-[Serverless Computing - AWS](https://aws.amazon.com/serverless/)
-[Why Serverless - Cloudflare](https://www.cloudflare.com/learning/serverless/why-use-serverless/)
+* [Scalability vs Elasticity](https://blog.turbonomic.com/blog/on-technology/cloud-elasticity-vs-cloud-scalability)
+* [Serverless Functions - Vercel](https://vercel.com/docs/concepts/functions)
+* [Serverless Computing - AWS](https://aws.amazon.com/serverless/)
+* [Why Serverless - Cloudflare](https://www.cloudflare.com/learning/serverless/why-use-serverless/)
 
